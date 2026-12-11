@@ -1,0 +1,23 @@
+server:
+  address: 127.0.0.1
+  port: 8082
+ruoyi:
+  name: 宠伴寄养
+  profile: "../.local/uploads"
+spring:
+  datasource:
+    druid:
+      master:
+        url: jdbc:mysql://127.0.0.1:3306/pet_boarding?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+        username: "你的 MySQL 用户名"
+        password: "你的 MySQL 密码"
+      statViewServlet:
+        enabled: false
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      database: 0
+      password: ""
+token:
+  secret: "替换为本机生成的随机字符串"
